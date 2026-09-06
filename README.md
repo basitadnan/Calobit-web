@@ -2,7 +2,7 @@
 
 # Calobit
 
-**Track calories, macros, and movement — offline or AI-powered, your choice.*
+**Track calories, macros, and movement — offline or AI-powered, your choice.**
 
 [![Live](https://img.shields.io/badge/live-Calobit.vercel.app-2E7D32?style=flat-square)](https://Calobit.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
