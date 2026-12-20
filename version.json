@@ -1,7 +1,7 @@
-{
-  "versionCode": 22,
-  "versionName": "1.24",
+﻿{
+  "versionCode": 24,
+  "versionName": "1.26",
   "minVersionCode": 2,
-  "notes": "v1.24: Fixed a crash on Android 14+ when starting a Walk/Run session — the app was missing a required foreground service type declaration.",
+  "notes": "New: goal-aware home (ring, streaks, macros and a \"What fits\" food suggestion), saved meals + one-tap re-logging, offline desi meal parsing, editable meal/water reminder times, weight tracker in Profile, and a big cleanup under the hood.",
   "apkUrl": "https://calobit.vercel.app/calobit-latest.apk"
 }
