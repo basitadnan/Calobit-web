@@ -1,0 +1,94 @@
+/* =========================================================================
+   CaloBit — design tokens
+   Source of truth: the app's app/src/index.css ("CaloBit Design System") and
+   app/public/manifest.json. Light only — the app has no dark theme.
+   ========================================================================= */
+
+:root {
+  color-scheme: light;
+
+  /* Type ----------------------------------------------------------------- */
+  --font-ui: 'DM Sans', -apple-system, 'Segoe UI', sans-serif;
+
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 15px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-4xl: 46px;
+  --text-5xl: 60px;
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-normal: 1.55;
+
+  --tracking-tight: -0.03em;
+  --tracking-snug: -0.015em;
+  --tracking-caps: 0.08em;
+
+  /* Spacing — 4px grid --------------------------------------------------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  --s-9: 48px;
+  --s-10: 64px;
+  --s-11: 80px;
+
+  /* Radii — the app's 20 / 12 / 8 set ------------------------------------ */
+  --r-card: 20px;
+  --r-sm: 12px;
+  --r-xs: 8px;
+  --r-pill: 999px;
+
+  /* Motion --------------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+  --dur-slow: 420ms;
+
+  /* Layout --------------------------------------------------------------- */
+  --wrap: 1120px;
+  --nav-h: 72px;
+
+  /* Color — CaloBit Design System ---------------------------------------- */
+  --lime: #c6f135;
+  --lime-dark: #a8cc2a;
+  --lime-light: #e8ffa0;
+  --lime-bg: #f4fdd8;
+
+  --bg: #ffffff;
+  --bg-alt: #f9fafb;
+  --card: #ffffff;
+  --line: #e5e7eb;
+  --line-soft: #f0f0f0;
+
+  --ink: #1a1a1a;
+  --ink-2: #6b7280;
+  --ink-3: #9ca3af;
+
+  /* The app icon's tile — used for dark anchors (download panel) */
+  --tile: #171a21;
+
+  /* Macro + status colours */
+  --protein: #14b8a6;
+  --carbs: #c6f135;
+  --fat: #f59e0b;
+  --red: #ef4444;
+
+  /* Depth */
+  --shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-lime: 0 6px 20px rgba(168, 204, 42, 0.35);
+
+  --hairline: 1px solid var(--line);
+}
