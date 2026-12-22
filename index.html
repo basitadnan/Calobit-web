@@ -198,6 +198,90 @@
       </div>
     </section>
 
+
+    <!-- ===================== LOGGING ===================== -->
+    <section class="section log-section" id="logging">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <span class="eyebrow">Logging</span>
+          <h2 class="h2">Three ways in.<br>Pick whichever is fastest.</h2>
+          <p class="lead">Type it, photograph it, or scan it. CaloBit uses whichever works offline first, and only reaches for AI when you ask.</p>
+        </div>
+
+        <div class="log-grid">
+          <!-- Offline desi parser — big card -->
+          <article class="log-card log-card-big" data-reveal>
+            <div class="log-copy">
+              <span class="icon-tile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h10"/><path d="M4 18h7"/></svg>
+              </span>
+              <h3 class="h3">Type it the way you'd say it</h3>
+              <p class="body">“2 roti, daal, 1 cup chai” is enough. The offline database knows desi food and everyday portions — no internet, no waiting, no guessing grams.</p>
+              <span class="chip chip-neutral">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 8h14"/><path d="M5 16h14"/></svg>
+                Works with no connection
+              </span>
+            </div>
+
+            <div class="parse-box" aria-hidden="true">
+              <div class="parse-input">
+                <span class="parse-caret"></span>
+                <span>2 roti, daal, 1 cup chai</span>
+              </div>
+              <ul class="parse-list">
+                <li><span>Roti</span><i>×2</i><b class="num">240</b></li>
+                <li><span>Daal</span><i>1 bowl</i><b class="num">180</b></li>
+                <li><span>Chai</span><i>1 cup</i><b class="num">90</b></li>
+              </ul>
+              <div class="parse-total">
+                <span>Total</span>
+                <b class="num">510 kcal</b>
+              </div>
+            </div>
+          </article>
+
+          <div class="log-side">
+            <!-- AI logging -->
+            <article class="log-card" data-reveal style="--reveal-delay:80ms">
+              <div class="log-row">
+                <span class="icon-tile is-protein">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="m21 16-4.5-4.5L7 21"/></svg>
+                </span>
+                <div>
+                  <h3 class="h3">Snap it, or describe it</h3>
+                  <p class="body">A photo of your plate or one sentence in plain text — AI breaks it into calories and macros when you opt in.</p>
+                </div>
+              </div>
+              <div class="ai-strip" aria-hidden="true">
+                <span class="ai-thumb"></span>
+                <span class="ai-result">
+                  <b>Chicken biryani</b>
+                  <small class="num">520 kcal · 18g protein</small>
+                </span>
+                <span class="ai-badge">AI</span>
+              </div>
+            </article>
+
+            <!-- Barcode -->
+            <article class="log-card" data-reveal style="--reveal-delay:140ms">
+              <div class="log-row">
+                <span class="icon-tile is-fat">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8"/><path d="M11 8v8"/><path d="M15 8v8"/><path d="M19 8v8"/></svg>
+                </span>
+                <div>
+                  <h3 class="h3">Scan the packet</h3>
+                  <p class="body">Local and regional products that AI and the database miss — point the camera at the barcode.</p>
+                </div>
+              </div>
+              <div class="barcode" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- @sections -->
   </main>
 
