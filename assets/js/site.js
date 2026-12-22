@@ -90,6 +90,29 @@
     targets.forEach((t) => spy.observe(t))
   }
 
+  /* ---------- Release info from version.json ---------- */
+  const metaEl = $('#apk-meta')
+  const footVersion = $('#foot-version')
+  if ((metaEl || footVersion) && window.fetch) {
+    fetch('version.json', { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((manifest) => {
+        if (!manifest || !manifest.versionName) return
+        if (metaEl) {
+          const name = (manifest.apkUrl || '').split('/').pop() || 'calobit-latest.apk'
+          const parts = [name]
+          if (manifest.sizeBytes) parts.push('~' + (manifest.sizeBytes / 1024 / 1024).toFixed(1) + ' MB')
+          parts.push('v' + manifest.versionName)
+          parts.push('Android 8.0+')
+          metaEl.innerHTML = parts.map((t) => '<span>' + t + '</span>').join('<i>·</i>')
+        }
+        if (footVersion) footVersion.textContent = 'v' + manifest.versionName
+      })
+      .catch(() => {
+        /* keep the static fallback */
+      })
+  }
+
   /* ---------- Scroll reveal ---------- */
   const revealEls = $$('[data-reveal]')
   if (revealEls.length && 'IntersectionObserver' in window && !reduceMotion) {

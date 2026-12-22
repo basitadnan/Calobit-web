@@ -1,7 +1,8 @@
-﻿{
+{
   "versionCode": 24,
   "versionName": "1.26",
   "minVersionCode": 2,
   "notes": "New: goal-aware home (ring, streaks, macros and a \"What fits\" food suggestion), saved meals + one-tap re-logging, offline desi meal parsing, editable meal/water reminder times, weight tracker in Profile, and a big cleanup under the hood.",
-  "apkUrl": "https://calobit.vercel.app/calobit-latest.apk"
+  "apkUrl": "https://calobit.vercel.app/calobit-latest.apk",
+  "sizeBytes": 29953063
 }
