@@ -74,7 +74,7 @@
 
   --ink: #1a1a1a;
   --ink-2: #6b7280;
-  --ink-3: #9ca3af;
+  --ink-3: #7c8595; /* darkened from #9ca3af for readable small labels */
 
   /* The app icon's tile — used for dark anchors (download panel) */
   --tile: #171a21;
