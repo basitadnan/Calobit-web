@@ -2367,3 +2367,26 @@ body.menu-open {
     grid-template-columns: 1fr;
   }
 }
+
+/* Footer release note */
+.foot-release {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-width: 44ch;
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-sm);
+  background: var(--bg-alt);
+  border: var(--hairline);
+  font-size: var(--text-xs);
+  color: var(--ink-2);
+  line-height: var(--leading-normal);
+}
+
+.foot-release b {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}

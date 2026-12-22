@@ -93,6 +93,7 @@
   /* ---------- Release info from version.json ---------- */
   const metaEl = $('#apk-meta')
   const footVersion = $('#foot-version')
+  const releaseNotes = $('#release-notes')
   if ((metaEl || footVersion) && window.fetch) {
     fetch('version.json', { cache: 'no-store' })
       .then((res) => (res.ok ? res.json() : null))
@@ -107,6 +108,7 @@
           metaEl.innerHTML = parts.map((t) => '<span>' + t + '</span>').join('<i>·</i>')
         }
         if (footVersion) footVersion.textContent = 'v' + manifest.versionName
+        if (releaseNotes && manifest.notes) releaseNotes.textContent = manifest.notes
       })
       .catch(() => {
         /* keep the static fallback */
